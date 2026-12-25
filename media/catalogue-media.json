@@ -1,0 +1,471 @@
+{
+  "version": 1,
+  "bookstore": {
+    "title": "TrustLand Digital Bookstore",
+    "slug": "trustland-bookstore",
+    "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/trustland-bookstore.jpg",
+    "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/trustland-bookstore.mp4",
+    "purchase_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/"
+  },
+  "products": [
+    {
+      "id": "product-1",
+      "title": "The Beginner's Guide to Making Money Online",
+      "type": "ebook",
+      "category": "Business & Digital Marketing",
+      "links": [
+        "https://trustland.gumroad.com/l/online-income-starter-guide"
+      ],
+      "slug": "the-beginner-s-guide-to-making-money-online",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/the-beginner-s-guide-to-making-money-online.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/the-beginner-s-guide-to-making-money-online.mp4",
+      "selar_url": null,
+      "gumroad_url": "https://trustland.gumroad.com/l/online-income-starter-guide"
+    },
+    {
+      "id": "product-2",
+      "title": "The Millionaire-by-Five Blueprint",
+      "type": "ebook",
+      "category": "Money & Property",
+      "links": [
+        "https://trustland.gumroad.com/l/millionaire-by-five-blueprint"
+      ],
+      "slug": "the-millionaire-by-five-blueprint",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/the-millionaire-by-five-blueprint.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/the-millionaire-by-five-blueprint.mp4",
+      "selar_url": null,
+      "gumroad_url": "https://trustland.gumroad.com/l/millionaire-by-five-blueprint"
+    },
+    {
+      "id": "product-3",
+      "title": "AI Mastery for Beginners",
+      "type": "course",
+      "category": "AI & Automation",
+      "links": [
+        "https://selar.com/28599f66t6",
+        "https://trustland.gumroad.com/l/ai-mastery-for-beginners"
+      ],
+      "slug": "ai-mastery-for-beginners",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/ai-mastery-for-beginners.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/ai-mastery-for-beginners.mp4",
+      "selar_url": "https://selar.com/28599f66t6",
+      "gumroad_url": "https://trustland.gumroad.com/l/ai-mastery-for-beginners"
+    },
+    {
+      "id": "product-4",
+      "title": "Master AI Automation",
+      "type": "course",
+      "category": "AI & Automation",
+      "links": [
+        "https://selar.com/6p0s41800r",
+        "https://trustland.gumroad.com/l/master-ai-automation"
+      ],
+      "slug": "master-ai-automation",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-ai-automation.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-ai-automation.mp4",
+      "selar_url": "https://selar.com/6p0s41800r",
+      "gumroad_url": "https://trustland.gumroad.com/l/master-ai-automation"
+    },
+    {
+      "id": "product-5",
+      "title": "Meta Ads: From Click to Customer",
+      "type": "course",
+      "category": "Business & Digital Marketing",
+      "links": [
+        "https://selar.com/0zc5818j36",
+        "https://trustland.gumroad.com/l/meta-ads-from-click-to-customer"
+      ],
+      "slug": "meta-ads-from-click-to-customer",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/meta-ads-from-click-to-customer.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/meta-ads-from-click-to-customer.mp4",
+      "selar_url": "https://selar.com/0zc5818j36",
+      "gumroad_url": "https://trustland.gumroad.com/l/meta-ads-from-click-to-customer"
+    },
+    {
+      "id": "product-6",
+      "title": "Master Freelancing",
+      "type": "course",
+      "category": "Career & Professional Skills",
+      "links": [
+        "https://selar.com/j7s9m17dx9",
+        "https://trustland.gumroad.com/l/master-freelancing"
+      ],
+      "slug": "master-freelancing",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-freelancing.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-freelancing.mp4",
+      "selar_url": "https://selar.com/j7s9m17dx9",
+      "gumroad_url": "https://trustland.gumroad.com/l/master-freelancing"
+    },
+    {
+      "id": "product-7",
+      "title": "Master Excel",
+      "type": "course",
+      "category": "Tech & Data",
+      "links": [
+        "https://selar.com/8809my8k1h",
+        "https://trustland.gumroad.com/l/master-excel"
+      ],
+      "slug": "master-excel",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-excel.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-excel.mp4",
+      "selar_url": "https://selar.com/8809my8k1h",
+      "gumroad_url": "https://trustland.gumroad.com/l/master-excel"
+    },
+    {
+      "id": "product-8",
+      "title": "Master E-Commerce",
+      "type": "course",
+      "category": "Business & Digital Marketing",
+      "links": [
+        "https://selar.com/61e7z56810",
+        "https://trustland.gumroad.com/l/master-ecommerce"
+      ],
+      "slug": "master-e-commerce",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-e-commerce.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-e-commerce.mp4",
+      "selar_url": "https://selar.com/61e7z56810",
+      "gumroad_url": "https://trustland.gumroad.com/l/master-ecommerce"
+    },
+    {
+      "id": "product-9",
+      "title": "Edit Like a Pro: Video Editing with CapCut",
+      "type": "course",
+      "category": "Design & Content Creation",
+      "links": [
+        "https://selar.com/30i3h79118",
+        "https://trustland.gumroad.com/l/edit-like-a-pro-capcut"
+      ],
+      "slug": "edit-like-a-pro-video-editing-with-capcut",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/edit-like-a-pro-video-editing-with-capcut.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/edit-like-a-pro-video-editing-with-capcut.mp4",
+      "selar_url": "https://selar.com/30i3h79118",
+      "gumroad_url": "https://trustland.gumroad.com/l/edit-like-a-pro-capcut"
+    },
+    {
+      "id": "product-10",
+      "title": "Canva: Design Like a Pro",
+      "type": "course",
+      "category": "Design & Content Creation",
+      "links": [
+        "https://selar.com/k776371371",
+        "https://trustland.gumroad.com/l/canva-design-like-a-pro"
+      ],
+      "slug": "canva-design-like-a-pro",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/canva-design-like-a-pro.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/canva-design-like-a-pro.mp4",
+      "selar_url": "https://selar.com/k776371371",
+      "gumroad_url": "https://trustland.gumroad.com/l/canva-design-like-a-pro"
+    },
+    {
+      "id": "product-11",
+      "title": "AI Website Builder",
+      "type": "course",
+      "category": "AI & Automation",
+      "links": [
+        "https://selar.com/0180888i00",
+        "https://trustland.gumroad.com/l/ai-website-builder"
+      ],
+      "slug": "ai-website-builder",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/ai-website-builder.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/ai-website-builder.mp4",
+      "selar_url": "https://selar.com/0180888i00",
+      "gumroad_url": "https://trustland.gumroad.com/l/ai-website-builder"
+    },
+    {
+      "id": "product-12",
+      "title": "Master AI Video Creation",
+      "type": "course",
+      "category": "AI & Automation",
+      "links": [
+        "https://selar.com/gfm444444g",
+        "https://trustland.gumroad.com/l/master-ai-video-creation"
+      ],
+      "slug": "master-ai-video-creation",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-ai-video-creation.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-ai-video-creation.mp4",
+      "selar_url": "https://selar.com/gfm444444g",
+      "gumroad_url": "https://trustland.gumroad.com/l/master-ai-video-creation"
+    },
+    {
+      "id": "product-13",
+      "title": "Master Content Creation: Build Your Brand and Grow Your Audience",
+      "type": "course",
+      "category": "Design & Content Creation",
+      "links": [
+        "https://selar.com/7978687916"
+      ],
+      "slug": "master-content-creation-build-your-brand-and-grow-your-audience",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-content-creation-build-your-brand-and-grow-your-audience.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-content-creation-build-your-brand-and-grow-your-audience.mp4",
+      "selar_url": "https://selar.com/7978687916",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-14",
+      "title": "Master Copywriting: Write Words That Sell",
+      "type": "course",
+      "category": "Business & Digital Marketing",
+      "links": [
+        "https://selar.com/ngi9911qf5"
+      ],
+      "slug": "master-copywriting-write-words-that-sell",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-copywriting-write-words-that-sell.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-copywriting-write-words-that-sell.mp4",
+      "selar_url": "https://selar.com/ngi9911qf5",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-15",
+      "title": "Master Virtual Assistance: Essential Skills for a Remote Career",
+      "type": "course",
+      "category": "Career & Professional Skills",
+      "links": [
+        "https://selar.com/p792n53763"
+      ],
+      "slug": "master-virtual-assistance-essential-skills-for-a-remote-career",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-virtual-assistance-essential-skills-for-a-remote-career.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-virtual-assistance-essential-skills-for-a-remote-career.mp4",
+      "selar_url": "https://selar.com/p792n53763",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-16",
+      "title": "Master Data Analysis: Turn Raw Data Into Powerful Business Decisions",
+      "type": "course",
+      "category": "Tech & Data",
+      "links": [
+        "https://selar.com/on66ahao5w"
+      ],
+      "slug": "master-data-analysis-turn-raw-data-into-powerful-business-decisions",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-data-analysis-turn-raw-data-into-powerful-business-decisions.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-data-analysis-turn-raw-data-into-powerful-business-decisions.mp4",
+      "selar_url": "https://selar.com/on66ahao5w",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-17",
+      "title": "Master Sales and Negotiation: The Art of Closing Deals",
+      "type": "course",
+      "category": "Business & Digital Marketing",
+      "links": [
+        "https://selar.com/8u24717898"
+      ],
+      "slug": "master-sales-and-negotiation-the-art-of-closing-deals",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-sales-and-negotiation-the-art-of-closing-deals.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-sales-and-negotiation-the-art-of-closing-deals.mp4",
+      "selar_url": "https://selar.com/8u24717898",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-18",
+      "title": "Master Project Management: Plan, Lead and Deliver Like a Pro",
+      "type": "course",
+      "category": "Career & Professional Skills",
+      "links": [
+        "https://selar.com/cw81722109"
+      ],
+      "slug": "master-project-management-plan-lead-and-deliver-like-a-pro",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-project-management-plan-lead-and-deliver-like-a-pro.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-project-management-plan-lead-and-deliver-like-a-pro.mp4",
+      "selar_url": "https://selar.com/cw81722109",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-19",
+      "title": "Master Cybersecurity: Protect Yourself, Your Data and Your Business",
+      "type": "course",
+      "category": "Tech & Data",
+      "links": [
+        "https://selar.com/5ju9c56u99"
+      ],
+      "slug": "master-cybersecurity-protect-yourself-your-data-and-your-business",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-cybersecurity-protect-yourself-your-data-and-your-business.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-cybersecurity-protect-yourself-your-data-and-your-business.mp4",
+      "selar_url": "https://selar.com/5ju9c56u99",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-20",
+      "title": "Master UI/UX Design: From Beginner to Digital Product Designer",
+      "type": "course",
+      "category": "Design & Content Creation",
+      "links": [
+        "https://selar.com/93r9891895"
+      ],
+      "slug": "master-ui-ux-design-from-beginner-to-digital-product-designer",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/master-ui-ux-design-from-beginner-to-digital-product-designer.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/master-ui-ux-design-from-beginner-to-digital-product-designer.mp4",
+      "selar_url": "https://selar.com/93r9891895",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-21",
+      "title": "Get Hired: From Job Application to Job Offer",
+      "type": "course",
+      "category": "Career & Professional Skills",
+      "links": [
+        "https://selar.com/8811mh1111"
+      ],
+      "slug": "get-hired-from-job-application-to-job-offer",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/get-hired-from-job-application-to-job-offer.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/get-hired-from-job-application-to-job-offer.mp4",
+      "selar_url": "https://selar.com/8811mh1111",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-22",
+      "title": "Break the Broke Cycle: Take Control of Your Money and Financial Future",
+      "type": "course",
+      "category": "Money & Property",
+      "links": [
+        "https://selar.com/msa1m2p9nq"
+      ],
+      "slug": "break-the-broke-cycle-take-control-of-your-money-and-financial-future",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/break-the-broke-cycle-take-control-of-your-money-and-financial-future.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/break-the-broke-cycle-take-control-of-your-money-and-financial-future.mp4",
+      "selar_url": "https://selar.com/msa1m2p9nq",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-23",
+      "title": "Love Without Losing Yourself: The Art of Building Healthy Relationships",
+      "type": "course",
+      "category": "Relationships & Family",
+      "links": [
+        "https://selar.com/81aw9q11l1"
+      ],
+      "slug": "love-without-losing-yourself-the-art-of-building-healthy-relationships",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/love-without-losing-yourself-the-art-of-building-healthy-relationships.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/love-without-losing-yourself-the-art-of-building-healthy-relationships.mp4",
+      "selar_url": "https://selar.com/81aw9q11l1",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-24",
+      "title": "Raise a Winner: Build Your Child's Confidence and Shape Their Future",
+      "type": "course",
+      "category": "Relationships & Family",
+      "links": [
+        "https://selar.com/8754895h18"
+      ],
+      "slug": "raise-a-winner-build-your-child-s-confidence-and-shape-their-future",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/raise-a-winner-build-your-child-s-confidence-and-shape-their-future.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/raise-a-winner-build-your-child-s-confidence-and-shape-their-future.mp4",
+      "selar_url": "https://selar.com/8754895h18",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-25",
+      "title": "Become Unstoppable: Master Your Mind and Transform Your Life",
+      "type": "course",
+      "category": "Personal Development & Wellbeing",
+      "links": [
+        "https://selar.com/11w7tb8719"
+      ],
+      "slug": "become-unstoppable-master-your-mind-and-transform-your-life",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/become-unstoppable-master-your-mind-and-transform-your-life.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/become-unstoppable-master-your-mind-and-transform-your-life.mp4",
+      "selar_url": "https://selar.com/11w7tb8719",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-26",
+      "title": "From Idea to Income: Start, Launch and Grow Your Own Business",
+      "type": "course",
+      "category": "Business & Digital Marketing",
+      "links": [
+        "https://selar.com/81y897i68f"
+      ],
+      "slug": "from-idea-to-income-start-launch-and-grow-your-own-business",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/from-idea-to-income-start-launch-and-grow-your-own-business.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/from-idea-to-income-start-launch-and-grow-your-own-business.mp4",
+      "selar_url": "https://selar.com/81y897i68f",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-27",
+      "title": "The Health Reset: Better Sleep, Healthier Habits and Everyday Wellbeing",
+      "type": "course",
+      "category": "Personal Development & Wellbeing",
+      "links": [
+        "https://selar.com/gj1m8t65q8"
+      ],
+      "slug": "the-health-reset-better-sleep-healthier-habits-and-everyday-wellbeing",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/the-health-reset-better-sleep-healthier-habits-and-everyday-wellbeing.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/the-health-reset-better-sleep-healthier-habits-and-everyday-wellbeing.mp4",
+      "selar_url": "https://selar.com/gj1m8t65q8",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-28",
+      "title": "Before You Say I Do: Everything You Should Discuss Before Marriage",
+      "type": "course",
+      "category": "Relationships & Family",
+      "links": [
+        "https://selar.com/198l17579p"
+      ],
+      "slug": "before-you-say-i-do-everything-you-should-discuss-before-marriage",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/before-you-say-i-do-everything-you-should-discuss-before-marriage.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/before-you-say-i-do-everything-you-should-discuss-before-marriage.mp4",
+      "selar_url": "https://selar.com/198l17579p",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-29",
+      "title": "Turn Your Knowledge Into Money: Create and Sell Digital Products",
+      "type": "course",
+      "category": "Business & Digital Marketing",
+      "links": [
+        "https://selar.com/877107u91d"
+      ],
+      "slug": "turn-your-knowledge-into-money-create-and-sell-digital-products",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/turn-your-knowledge-into-money-create-and-sell-digital-products.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/turn-your-knowledge-into-money-create-and-sell-digital-products.mp4",
+      "selar_url": "https://selar.com/877107u91d",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-30",
+      "title": "From Tenant to Landlord: The Smart Guide to Property Ownership",
+      "type": "course",
+      "category": "Money & Property",
+      "links": [
+        "https://selar.com/a899j9105c"
+      ],
+      "slug": "from-tenant-to-landlord-the-smart-guide-to-property-ownership",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/from-tenant-to-landlord-the-smart-guide-to-property-ownership.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/from-tenant-to-landlord-the-smart-guide-to-property-ownership.mp4",
+      "selar_url": "https://selar.com/a899j9105c",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-31",
+      "title": "The Confidence Code: Master Communication, Public Speaking and Self-Confidence",
+      "type": "course",
+      "category": "Career & Professional Skills",
+      "links": [
+        "https://selar.com/9098q8t57g"
+      ],
+      "slug": "the-confidence-code-master-communication-public-speaking-and-self-confidence",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/the-confidence-code-master-communication-public-speaking-and-self-confidence.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/the-confidence-code-master-communication-public-speaking-and-self-confidence.mp4",
+      "selar_url": "https://selar.com/9098q8t57g",
+      "gumroad_url": null
+    },
+    {
+      "id": "product-32",
+      "title": "Speak English Like a Pro: Practical English for Everyday Life and Career Success",
+      "type": "course",
+      "category": "Career & Professional Skills",
+      "links": [
+        "https://selar.com/17139zq077"
+      ],
+      "slug": "speak-english-like-a-pro-practical-english-for-everyday-life-and-career-success",
+      "image_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/covers/speak-english-like-a-pro-practical-english-for-everyday-life-and-career-success.jpg",
+      "reel_url": "https://trustland-bookstore.trustlanddmatrlx.workers.dev/media/reels/speak-english-like-a-pro-practical-english-for-everyday-life-and-career-success.mp4",
+      "selar_url": "https://selar.com/17139zq077",
+      "gumroad_url": null
+    }
+  ],
+  "note": "Media URLs use the bookstore domain; verify deployment before making API requests. Videos are silent, 8-second vertical motion promos."
+}
